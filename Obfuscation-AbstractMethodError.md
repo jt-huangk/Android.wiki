@@ -12,4 +12,5 @@ the parent class has some abstract method, but when we implement its child, we h
 so when proguard the project, it will remove these implemented method in the code.
 
 Action:
+
 just to keep its child class or keep the class which has the defined variable.
