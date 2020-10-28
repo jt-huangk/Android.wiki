@@ -1,7 +1,8 @@
 1)
 View vStatus = inflate(context, R.layout.xxxxxx, null);
 
-2)use this:
+2)
+use this:
 
 void calculateViewWidth(View view) {
 
