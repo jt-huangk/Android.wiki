@@ -24,12 +24,13 @@ and the value is lile 5dp = 10dp/2.
 </RelativeLayout>
 
 
-
-
 ## Reason:
+the the releativeLayout has the attributes("center"), it will make its children in center, it seems it will re-calculate the right-magin and left-magin.
+and make its child centered.
 
 
 ## Action:
+if we want to set margin, we need to set left/right margin at the same time, just like the padding
 
 
 
