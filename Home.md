@@ -4,3 +4,5 @@ Welcome to the Android wiki!
 
 [AbstractMethodError](https://github.com/jt-huangk/Android/wiki/Obfuscation-AbstractMethodError)
 
+[Crash-happens-when-recreate-activity](https://github.com/jt-huangk/Android/wiki/Crash-happens-when-recreate-activity)
+
