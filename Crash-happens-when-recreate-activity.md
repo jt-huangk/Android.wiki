@@ -1,3 +1,6 @@
+
+Simulate how does the process  been killed in background
+
 in tablet or phone:
 1)the easiest way
 
